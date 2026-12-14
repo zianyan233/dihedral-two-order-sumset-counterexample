@@ -1,0 +1,27 @@
+{
+  "title": "A dihedral counterexample to simultaneous infinite product sets",
+  "status": "preprint",
+  "authors": [
+    {
+      "name": "Yuanhongde Wang",
+      "orcid": "0009-0002-0915-1481"
+    }
+  ],
+  "date": "2026-12-15",
+  "version": "1.0.0",
+  "license": "MIT",
+  "pdf": "paper/main.pdf",
+  "tex": "paper/main.tex",
+  "problemSources": [
+    {
+      "label": "Journal of the American Mathematical Society 37 (2024) · §8.3, Question 8.7, PDF p. 44",
+      "url": "https://par.nsf.gov/servlets/purl/10501685#page=44"
+    },
+    {
+      "label": "Journal of the American Mathematical Society · Source paper",
+      "url": "https://doi.org/10.1090/jams/1030"
+    }
+  ],
+  "verification": "Lean 4.33.1 verifies the concrete dihedral group, both Følner intersection limits, density 1/4, and the two-order obstruction to infinite product sets. Fourteen named independent-import checks.",
+  "aiDisclosure": "AI tools materially assisted research, proof audits and preparation. This preprint has not undergone external journal peer review."
+}

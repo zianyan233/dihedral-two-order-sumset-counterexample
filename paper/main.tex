@@ -1,0 +1,86 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[Path=fonts/,BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setmathfont{latinmodern-math.otf}[Path=fonts/]
+\setlength{\emergencystretch}{2em}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+
+\newenvironment{proof}{\par\noindent\textit{Proof.}\ }{\hfill\rule{.65ex}{.65ex}\par}
+\newcommand{\Z}{\mathbb Z}
+\title{A dihedral counterexample to simultaneous infinite product sets}
+\author{Yuanhongde Wang}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Question 8.7 of Kra, Moreira, Richter and Robertson negatively.
+In the infinite dihedral group, the positive-coordinate reflections form a set
+of density $1/4$ along a two-sided F\o lner sequence. If both $BC$ and $CB$
+lie in this set, one of the factors is finite. The same set nevertheless
+contains a one-sided product of two infinite sets.
+\end{abstract}
+
+For subsets of a group, write $BC=\{bc:b\in B,c\in C\}$. Question 8.7
+of \cite[\S8.3]{KMRR} asks if every subset of positive upper density along
+some two-sided F\o lner sequence in an amenable group contains $BC\cup CB$
+for two infinite sets $B,C$. The order restriction is essential.
+
+\begin{theorem}
+Let $G=\Z\rtimes\{1,-1\}$ with
+$(x,\epsilon)(y,\eta)=(x+\epsilon y,\epsilon\eta)$, and let
+$A=\{(y,-1):y\ge 1\}$. For $F_N=([-N,N]\cap\Z)\times\{1,-1\}$,
+the sequence $(F_N)_{N\ge1}$ is two-sided F\o lner and
+$|A\cap F_N|/|F_N|\to1/4$.
+If $B,C\subset G$ and $BC\cup CB\subset A$, then at least one of $B,C$ is finite.
+\end{theorem}
+
+\begin{proof}
+For $g=(a,\epsilon)$, left multiplication sends each sign layer of $F_N$
+to a sign layer whose coordinate interval is $a+[-N,N]$: the original
+interval is invariant under reflection. Right multiplication sends the
+layer of sign $\eta$ to sign $\eta\epsilon$ and shifts its coordinate
+interval by $\eta a$. Each layer in either symmetric difference
+$gF_N\triangle F_N$ or $F_Ng\triangle F_N$ consequently contains
+exactly $2\min(|a|,2N+1)$ points. Dividing by $|F_N|=2(2N+1)$ gives a
+ratio at most $2|a|/(2N+1)$, tending to zero for each fixed $g$.
+This proves the two-sided property; in particular $G$ is countable and
+amenable. Direct counting gives
+$|A\cap F_N|/|F_N|=N/(4N+2)\to1/4$.
+
+It remains to consider nonempty $B,C$. The sign homomorphism and
+$BC\subset A$ force each factor to have constant sign, and those signs
+are opposite: fix one element in each factor in turn. By exchanging
+$B,C$ if necessary, suppose $B$ consists of translations. Fix
+$c=(y,-1)\in C$. For each $b=(x,1)\in B$ the products
+$bc=(x+y,-1)$ and $cb=(y-x,-1)$ both belong to $A$. Hence
+$1-y\le x\le y-1$. Only finitely many translations lie in this interval,
+so $B$ is finite.
+\end{proof}
+
+For comparison, take nonnegative translations as the left factor
+and positive-coordinate reflections as the
+right factor to obtain an infinite product inside $A$: explicitly
+$\{(x,1):x\ge0\}\,\{(y,-1):y\ge1\}\subset A$. The counterexample
+concerns simultaneous orders, not existence of an ordinary $BC$.
+
+\paragraph{Verification and disclosure.}
+This work received substantial AI assistance. The Lean 4.33.1
+statement checks the group operations, both F\o lner limits, the
+density limit, and the simultaneous-product obstruction for infinite
+sets. Fourteen named declarations were checked on a fresh import.
+The separate Python regression checks product and interval formulas
+exactly on finite fixtures; it is not the proof of the infinite statement.
+
+\begin{thebibliography}{1}
+\bibitem{KMRR}
+B. Kra, J. Moreira, F. K. Richter, and D. Robertson,
+\emph{Infinite sumsets in sets with positive density},
+J. Amer. Math. Soc. \textbf{37} (2024), 637--682.
+\href{https://doi.org/10.1090/jams/1030}{doi:10.1090/jams/1030}.
+\end{thebibliography}
+\end{document}
