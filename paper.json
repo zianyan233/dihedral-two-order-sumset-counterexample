@@ -23,5 +23,6 @@
     }
   ],
   "verification": "Lean 4.33.1 verifies the concrete dihedral group, both Følner intersection limits, density 1/4, and the two-order obstruction to infinite product sets. Fourteen named independent-import checks.",
-  "aiDisclosure": "AI tools materially assisted research, proof audits and preparation. This preprint has not undergone external journal peer review."
+  "aiDisclosure": "AI tools materially assisted research, proof audits and preparation. This preprint has not undergone external journal peer review.",
+  "zenodoDoi": "10.5281/zenodo.25202613"
 }

@@ -2,7 +2,7 @@
 
 Yuanhongde Wang · December 2026 · Preprint
 
-[Preprint (PDF)](paper/main.pdf) · [LaTeX](paper/main.tex) · [Verification](verification/README.md)
+[Preprint (PDF)](paper/main.pdf) · [LaTeX](paper/main.tex) · [Verification](verification/README.md) · [Zenodo archive](https://doi.org/10.5281/zenodo.25202613)
 
 This preprint gives a negative answer to [Question 8.7 of Kra, Moreira, Richter and Robertson](https://par.nsf.gov/servlets/purl/10501685#page=44). The positive-coordinate reflections in the infinite dihedral group have density 1/4 along a two-sided Følner sequence. If both products `BC` and `CB` are contained in that set, one factor is finite. An ordinary one-order product of two infinite sets does exist in the same set.
 
